@@ -1,0 +1,6 @@
+{
+  "name": "Candy Match Game",
+  "description": "An interactive, animated Candy Match game with challenging levels, obstacles, daily power-ups, and particle explosion effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

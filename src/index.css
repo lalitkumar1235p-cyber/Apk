@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-float-up: float-up 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  
+  @keyframes float-up {
+    0% {
+      transform: translateY(0) scale(1);
+      opacity: 1;
+    }
+    30% {
+      transform: translateY(-20px) scale(1.1);
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(-80px) scale(0.85);
+      opacity: 0;
+    }
+  }
+}
+
+/* Custom CSS Helpers for retro/arcade shapes and cursors */
+.clip-triangle {
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+.cursor-crosshair {
+  cursor: crosshair;
+}
+
+body {
+  background-color: #020617;
+  color: #f1f5f9;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
